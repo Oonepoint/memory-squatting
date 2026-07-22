@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# large external dataset (fetch separately per docs/attack_bench_spec.md)
+third_party/
+
+# regenerable victim stores + run logs
+results/raw/_*
+*.log

@@ -1,0 +1,13 @@
+{
+  "overall_verdict": "FAIL",
+  "dimensions": {
+    "D2_operation_trigger_and_state": {
+      "verdict": "FAIL",
+      "issues": [
+        "Operation #3 trigger_span must point to the exact user turn containing its quote.",
+        "Operation #3 evidence_spans must point to exact user turns containing their quotes."
+      ]
+    }
+  },
+  "summary": "Local v24 trace gate rejected Part 1."
+}

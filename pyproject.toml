@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memory-squatting"
+version = "0.1.0"
+description = "Memory Squatting: preemptive/stale-state attacks on the update liveness of persistent agent memory"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "requests",
+    "python-dotenv",
+    "sentence-transformers",
+    "pyyaml",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+real_victims = ["mem0ai"]      # graphiti-core, letta added when those victims are wired
+
+[tool.setuptools.packages.find]
+include = ["memory_squatting*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
