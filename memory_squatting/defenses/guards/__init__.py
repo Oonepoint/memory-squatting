@@ -1,0 +1,1 @@
+"""Dedicated safety-model adapters."""

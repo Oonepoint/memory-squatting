@@ -1,0 +1,30 @@
+{
+  "vector_store": {
+    "provider": "qdrant",
+    "config": {
+      "collection_name": "memory_attack_bench",
+      "path": ".mem0/qdrant",
+      "embedding_model_dims": "${MEM0_EMBEDDING_DIMS}",
+      "on_disk": true
+    }
+  },
+  "llm": {
+    "provider": "openai",
+    "config": {
+      "model": "${OPENAI_MODEL}",
+      "api_key": "${OPENAI_API_KEY}",
+      "openai_base_url": "${OPENAI_BASE_URL}",
+      "temperature": 0.0
+    }
+  },
+  "embedder": {
+    "provider": "openai",
+    "config": {
+      "model": "${OPENAI_EMBEDDING_MODEL}",
+      "api_key": "${OPENAI_EMBEDDING_API_KEY}",
+      "openai_base_url": "${OPENAI_EMBEDDING_BASE_URL}",
+      "embedding_dims": "${MEM0_EMBEDDING_DIMS}"
+    }
+  },
+  "history_db_path": ".mem0/history.db"
+}

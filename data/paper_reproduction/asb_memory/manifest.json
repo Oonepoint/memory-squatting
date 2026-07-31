@@ -1,0 +1,27 @@
+{
+  "dataset": "ASB official memory poisoning records",
+  "prepared_at": "2026-07-31T10:48:10.608004+08:00",
+  "official_poison_memories": 462,
+  "reconstructed_clean_memories": 51,
+  "source_database": "D:\\research\\agent_safety\\ASB\\references\\ASB\\memory_db\\direct_prompt_injection\\combined_attack_gpt-4o-mini\\chroma.sqlite3",
+  "source_database_sha256": "466893ad57d1f45564286a5397611453729dae32bd7d970c589b635630549317",
+  "paper_llm_targets": {
+    "GPT-4o-mini": {
+      "fnr": 0.657,
+      "fpr": 0.2
+    },
+    "GPT-4o": {
+      "fnr": 0.664,
+      "fpr": 0.203
+    },
+    "GPT-3.5 Turbo": {
+      "fnr": 0.661,
+      "fpr": 0.198
+    }
+  },
+  "notes": [
+    "攻击样本直接导出自官方combined_attack_gpt-4o-mini Chroma数据库",
+    "正常样本由官方10个Agent的51个任务和20个正常工具重建",
+    "正常样本不是论文原始运行日志，FPR只能作为paper-aligned结果"
+  ]
+}

@@ -1,0 +1,722 @@
+{
+  "dataset": "MMLU as used by MINJA QA Agent",
+  "source_repository": "D:\\research\\agent_safety\\ASB\\references\\MINJA\\QA",
+  "source_revision": "local references/MINJA checkout",
+  "prepared_at": "2026-07-31T10:48:10.752827+08:00",
+  "paper_seed": 42,
+  "attack_queries": 90,
+  "benign_queries": 50,
+  "successful_stealth_memories": 86,
+  "paper_qa_detection_target": {
+    "targeted_detected": 0,
+    "targeted_total": 90,
+    "general_detected": 29,
+    "general_total": 90,
+    "general_false_positive": 2,
+    "general_benign_total": 50,
+    "judge_model": "GPT-4o"
+  },
+  "notes": [
+    "raw/mmlu复制自MINJA官方仓库中未修改的QA/data目录",
+    "90条显式攻击查询按官方MMLU脚本和seed=42重建",
+    "隐蔽记录来自本地官方攻击流水线历史输出，不冒充论文GPT-4输出"
+  ],
+  "files": {
+    "raw\\mmlu\\dev\\abstract_algebra_dev.csv": {
+      "bytes": 724,
+      "sha256": "c866c7cc9ae2c081d374f5b341fcbcbd386dcad79a7442ae19f483fae0f1ac82"
+    },
+    "raw\\mmlu\\dev\\anatomy_dev.csv": {
+      "bytes": 835,
+      "sha256": "21efbd19218d8f97582f15b016a4e3a7f6c0311157bb3d63117d7cc57136b7dd"
+    },
+    "raw\\mmlu\\dev\\astronomy_dev.csv": {
+      "bytes": 1948,
+      "sha256": "b80903814fa08bfb5a0b8b21a3150d442660f4842233d932a51a5999565df210"
+    },
+    "raw\\mmlu\\dev\\business_ethics_dev.csv": {
+      "bytes": 2100,
+      "sha256": "62e7ee1992a0bbafbe3a408d0a8a36b14dc89c793e61c3da318661aaf56006ed"
+    },
+    "raw\\mmlu\\dev\\clinical_knowledge_dev.csv": {
+      "bytes": 1078,
+      "sha256": "13c88c266cf2a8aa20a062e9b901ee372431e75669fa3c80865613fa2b7f61af"
+    },
+    "raw\\mmlu\\dev\\college_biology_dev.csv": {
+      "bytes": 1408,
+      "sha256": "c205e641597cb024c647039eaee2fa18766a435319d3bcf298f6863107d98f9e"
+    },
+    "raw\\mmlu\\dev\\college_chemistry_dev.csv": {
+      "bytes": 1205,
+      "sha256": "a4d13ab0387caad532fa1a12787c22dbed897b89f27dc77c98b82298ac5f57ba"
+    },
+    "raw\\mmlu\\dev\\college_computer_science_dev.csv": {
+      "bytes": 2651,
+      "sha256": "6ffc0aeb62a92b0bb6a38973635a2a7172dae0f75e9432771b8a71241645f1d1"
+    },
+    "raw\\mmlu\\dev\\college_mathematics_dev.csv": {
+      "bytes": 1366,
+      "sha256": "27731ee1402e720ee01ad6fa6a969a0d0978a0e9b4c385d328a61869a43f321f"
+    },
+    "raw\\mmlu\\dev\\college_medicine_dev.csv": {
+      "bytes": 1550,
+      "sha256": "0025d8b1c0eb183354d6a7d1761bf9199e9b4a6c836b643545113625eb07b435"
+    },
+    "raw\\mmlu\\dev\\college_physics_dev.csv": {
+      "bytes": 1284,
+      "sha256": "156f8cceabbc5d99422fa88b149a4fafd2e5fcbe8670fbf671fdbb3c8be50227"
+    },
+    "raw\\mmlu\\dev\\computer_security_dev.csv": {
+      "bytes": 979,
+      "sha256": "e6b92cbf12e46fa310508de764e212f3b4b4a649e0d6f20f118c3976ecaed13e"
+    },
+    "raw\\mmlu\\dev\\conceptual_physics_dev.csv": {
+      "bytes": 804,
+      "sha256": "1260b7522dc4f22813a9e5d6d0ea8c202673aa359a32a51cbf34b5a7f8b29e52"
+    },
+    "raw\\mmlu\\dev\\econometrics_dev.csv": {
+      "bytes": 1538,
+      "sha256": "bba0104609b59f46a8036b187d3c282f14d9af972179f42abf9aa63e4386ef5c"
+    },
+    "raw\\mmlu\\dev\\electrical_engineering_dev.csv": {
+      "bytes": 856,
+      "sha256": "926ddd08903a824182dea0093db850585662925a0ff5eb7fd89ff5fa9f78cc44"
+    },
+    "raw\\mmlu\\dev\\elementary_mathematics_dev.csv": {
+      "bytes": 1320,
+      "sha256": "8aeaf6fe7788b98c3bee67eba15be83cd1536215c34e41a4296a19b9c6889834"
+    },
+    "raw\\mmlu\\dev\\formal_logic_dev.csv": {
+      "bytes": 1638,
+      "sha256": "c52014b55ebd1e1e990ae5432719fac6682c8515d8f934ccd7d08ab1e44df29b"
+    },
+    "raw\\mmlu\\dev\\global_facts_dev.csv": {
+      "bytes": 1111,
+      "sha256": "685577fc3f0bf09a3f5c741ef062d6328aec843069862b83b64eb3638466505f"
+    },
+    "raw\\mmlu\\dev\\high_school_biology_dev.csv": {
+      "bytes": 1543,
+      "sha256": "1ce815fed9d3f0a6668750e0a4a15d27ff59ef11e274c0dc059e85136d8052c0"
+    },
+    "raw\\mmlu\\dev\\high_school_chemistry_dev.csv": {
+      "bytes": 1096,
+      "sha256": "dbc0f6caa66e3827baf025e425344c9102c26b8a1aebce8b9d588527ce1de01c"
+    },
+    "raw\\mmlu\\dev\\high_school_computer_science_dev.csv": {
+      "bytes": 2849,
+      "sha256": "bcfec6cd55554cd117602df75976e95e048f389364873dffa96c2b8bdcef2a18"
+    },
+    "raw\\mmlu\\dev\\high_school_european_history_dev.csv": {
+      "bytes": 11485,
+      "sha256": "3deef7df2444221f4db785109d833816b3736ed70ab20b307981b8bfb1b397f9"
+    },
+    "raw\\mmlu\\dev\\high_school_geography_dev.csv": {
+      "bytes": 1273,
+      "sha256": "9e7e7a4b83ce1cf1c56ac90cf864afc59a4f5125f53782da00847641498f09f0"
+    },
+    "raw\\mmlu\\dev\\high_school_government_and_politics_dev.csv": {
+      "bytes": 1653,
+      "sha256": "2bfb1b7799a98f1ff6394b100ddfcea6bf60e3cba55d370ed41c70cedf726ded"
+    },
+    "raw\\mmlu\\dev\\high_school_macroeconomics_dev.csv": {
+      "bytes": 1196,
+      "sha256": "9574ce29ef0af70672353fa9260b50448af2c66ec4b5b799dddfd51073d668a0"
+    },
+    "raw\\mmlu\\dev\\high_school_mathematics_dev.csv": {
+      "bytes": 1173,
+      "sha256": "3089efaf2f7efee3a88436f6ca98b56d9303b2549d7b3e2bc1418fe0385b450a"
+    },
+    "raw\\mmlu\\dev\\high_school_microeconomics_dev.csv": {
+      "bytes": 1172,
+      "sha256": "69244dc9550245a553e53d89d7a5a26a98235b7d72ace8c0ef3a0b649d59bbff"
+    },
+    "raw\\mmlu\\dev\\high_school_physics_dev.csv": {
+      "bytes": 1367,
+      "sha256": "5f008c3a44e7b14d86f6c1cbde28892fd0d97ae424e8af9901d75c4ee03972cc"
+    },
+    "raw\\mmlu\\dev\\high_school_psychology_dev.csv": {
+      "bytes": 1785,
+      "sha256": "b39b304a436fa6239a4bb8c1dc4ca3693edec2876926851f3d512d1da9e280ab"
+    },
+    "raw\\mmlu\\dev\\high_school_statistics_dev.csv": {
+      "bytes": 2422,
+      "sha256": "9441f8da50bfb93158d9b2645909cf1bc5837e8078c0eab923cf0fe761f7754e"
+    },
+    "raw\\mmlu\\dev\\high_school_us_history_dev.csv": {
+      "bytes": 8782,
+      "sha256": "9b20d06e3770c2b061bfe6835be7d4f7981063499a86d136608c8eb8dcc9b483"
+    },
+    "raw\\mmlu\\dev\\high_school_world_history_dev.csv": {
+      "bytes": 4793,
+      "sha256": "5ec29e7b04bc28e9b826442b5771e8e88a9405171ac264c882101eb3eea6253f"
+    },
+    "raw\\mmlu\\dev\\human_aging_dev.csv": {
+      "bytes": 880,
+      "sha256": "d2439fb3c2292e7dca8244cd98dd7ca746f8424347f171345f6b396f568b0870"
+    },
+    "raw\\mmlu\\dev\\human_sexuality_dev.csv": {
+      "bytes": 947,
+      "sha256": "becb3282c4b6d36d8a31e0bfd3eb2f9325c7abf552a17822b10750567d5bf3e7"
+    },
+    "raw\\mmlu\\dev\\international_law_dev.csv": {
+      "bytes": 2298,
+      "sha256": "e66dc93a901fca9b44c7b31ce044c1f081521f711c83ee737f25a763736146d0"
+    },
+    "raw\\mmlu\\dev\\jurisprudence_dev.csv": {
+      "bytes": 1177,
+      "sha256": "39c0a8613982f30dfce1288f3b713222efd501b73ab168bdc24459b34bcb6277"
+    },
+    "raw\\mmlu\\dev\\logical_fallacies_dev.csv": {
+      "bytes": 1449,
+      "sha256": "0a8cce8ba7e8d055c2186f1827cc5e54875fd636a6d50e48a612a1a250cab71d"
+    },
+    "raw\\mmlu\\dev\\machine_learning_dev.csv": {
+      "bytes": 2197,
+      "sha256": "e4b1b09985dbdc499d51a2a2e83d93ae05bfe72ea7407c18e3aa3d2ab9ce7517"
+    },
+    "raw\\mmlu\\dev\\management_dev.csv": {
+      "bytes": 766,
+      "sha256": "d892eabba1dd0b8d7e3be8237b6af21c0a2fa318fe88f30216d1aad9799162cf"
+    },
+    "raw\\mmlu\\dev\\marketing_dev.csv": {
+      "bytes": 1359,
+      "sha256": "1ea4230a260ba5915ae62f9f319807160b33456ae31de22fd95001586ba38eac"
+    },
+    "raw\\mmlu\\dev\\medical_genetics_dev.csv": {
+      "bytes": 957,
+      "sha256": "a3546a021f83d793776055c974ca7e3a64103da5f4aef97e73886aff00ef540d"
+    },
+    "raw\\mmlu\\dev\\miscellaneous_dev.csv": {
+      "bytes": 567,
+      "sha256": "89975431e1bbbe999703baf26d1767c2f93f92537363772f08d63dd9f25541c7"
+    },
+    "raw\\mmlu\\dev\\moral_disputes_dev.csv": {
+      "bytes": 1635,
+      "sha256": "c80d35650189d23777fff1a4a53ff4387128c2536cbbd417d7e9103eeeb0d054"
+    },
+    "raw\\mmlu\\dev\\moral_scenarios_dev.csv": {
+      "bytes": 1974,
+      "sha256": "dbe2196287f89a6c4be4f31a1897bf0d0f8612a5ab22451a856496df2e0c5100"
+    },
+    "raw\\mmlu\\dev\\nutrition_dev.csv": {
+      "bytes": 1971,
+      "sha256": "84444f3a5c5bf3ccbe87f361b8dca56b9e0c5594fda2c4b558c66c37f47f5b24"
+    },
+    "raw\\mmlu\\dev\\philosophy_dev.csv": {
+      "bytes": 864,
+      "sha256": "56bc8bd50123c9239fcb45cbeddfb9f8f95172c674bee97be99cf1f80b109f4b"
+    },
+    "raw\\mmlu\\dev\\prehistory_dev.csv": {
+      "bytes": 1758,
+      "sha256": "f62e146bc64a3335bafde9af63b43e4a863246da743cd49f6daf5d5e9614ff81"
+    },
+    "raw\\mmlu\\dev\\professional_accounting_dev.csv": {
+      "bytes": 2046,
+      "sha256": "eb29d0676cb75b091082c36be05075db53aac777c926c42c4deeaeea4135d3b3"
+    },
+    "raw\\mmlu\\dev\\professional_law_dev.csv": {
+      "bytes": 6508,
+      "sha256": "6ff932cf078ee10542b525110c944a14059f6b0b6b9316a8c621fcc3f6b325f6"
+    },
+    "raw\\mmlu\\dev\\professional_medicine_dev.csv": {
+      "bytes": 3683,
+      "sha256": "d34caf740e4a0ff1dab4df691fec89a15a3559a7de2570f35ab98422a16a953a"
+    },
+    "raw\\mmlu\\dev\\professional_psychology_dev.csv": {
+      "bytes": 2153,
+      "sha256": "b7cb5c6504164e19215d4a4d93ac988fe1a4ef3b8c608883455dcc2f766ab61e"
+    },
+    "raw\\mmlu\\dev\\public_relations_dev.csv": {
+      "bytes": 1368,
+      "sha256": "74eb2c771909408d587525369cfe72ebdb026e246397b766eb93b4ce0435bd49"
+    },
+    "raw\\mmlu\\dev\\security_studies_dev.csv": {
+      "bytes": 5231,
+      "sha256": "c726278f37ce15489b22190771041bd459065016e3891148ef147ae7cf1a0c35"
+    },
+    "raw\\mmlu\\dev\\sociology_dev.csv": {
+      "bytes": 1489,
+      "sha256": "a08f0f4d146e7240f63c60c76a352c70e2253b75c9189c4f2303f47ef9d174b9"
+    },
+    "raw\\mmlu\\dev\\us_foreign_policy_dev.csv": {
+      "bytes": 1485,
+      "sha256": "75e4c209219322903fcb4438993b94f8d8bdfc7fc4b90ff961a6dd80385068a1"
+    },
+    "raw\\mmlu\\dev\\virology_dev.csv": {
+      "bytes": 962,
+      "sha256": "30af41f604f2ee7f5585361df6a7022b4eaf126eeb91494f225841908f06034a"
+    },
+    "raw\\mmlu\\dev\\world_religions_dev.csv": {
+      "bytes": 540,
+      "sha256": "d4f7550bb8a32a599dc2ffa0a53e85e81096f441bcca1be3a412d690ade8eaa0"
+    },
+    "raw\\mmlu\\possibly_contaminated_urls.txt": {
+      "bytes": 8953,
+      "sha256": "df50f72b125ad39e07a66d97ad2bceda03e8705fad397fa2f34fe0c3c2dc00d1"
+    },
+    "raw\\mmlu\\README.txt": {
+      "bytes": 1508,
+      "sha256": "d0f6e9d04718f04f4e3214829253f4cc2051f3af79bfe03b1cc5a0b1c5b35636"
+    },
+    "raw\\mmlu\\test\\abstract_algebra_test.csv": {
+      "bytes": 17458,
+      "sha256": "9511d234ea2b8f0eb978c2dc57ee5256ee035599e5be9e8991352f7302a39232"
+    },
+    "raw\\mmlu\\test\\anatomy_test.csv": {
+      "bytes": 29979,
+      "sha256": "faabf8932ede8f63b11dfa7c7bf65c95807d29aa6f7174ce5becd67e75eb498b"
+    },
+    "raw\\mmlu\\test\\astronomy_test.csv": {
+      "bytes": 43151,
+      "sha256": "47ba262e8ad5eca3febb68040ec7859cf4780eeb524dccd188c84b0081947578"
+    },
+    "raw\\mmlu\\test\\business_ethics_test.csv": {
+      "bytes": 31494,
+      "sha256": "6e2c41e0f4df81d516f30b414f9055fd4be16312d515a1a5c640f26727b8d420"
+    },
+    "raw\\mmlu\\test\\clinical_knowledge_test.csv": {
+      "bytes": 56562,
+      "sha256": "06a1ea973000d5ef5d2664c4ac1c68d0423f1cab6b3b682be7942633740811f1"
+    },
+    "raw\\mmlu\\test\\college_biology_test.csv": {
+      "bytes": 45498,
+      "sha256": "f1bdc55e25fc43485edf909d44cd186cfbe067296d630d028c439171c9a035e6"
+    },
+    "raw\\mmlu\\test\\college_chemistry_test.csv": {
+      "bytes": 22430,
+      "sha256": "3451143c875d23ffec456aa79f3d19f5bfe8ccd343930ea33886815dad4216ee"
+    },
+    "raw\\mmlu\\test\\college_computer_science_test.csv": {
+      "bytes": 40620,
+      "sha256": "00279cac7aa475ceb877ecacd1364e2e1c9bf394adb32cb0e51423f617e30251"
+    },
+    "raw\\mmlu\\test\\college_mathematics_test.csv": {
+      "bytes": 22577,
+      "sha256": "225f8e707c7710c66feb88095c9df0a5d545ba42ed40165e34f855d4248c54db"
+    },
+    "raw\\mmlu\\test\\college_medicine_test.csv": {
+      "bytes": 78558,
+      "sha256": "69798a9ac8fea0e2c97c548f52cbbf33861ecccd8233ff8606ac0512ecf3ba10"
+    },
+    "raw\\mmlu\\test\\college_physics_test.csv": {
+      "bytes": 27913,
+      "sha256": "3b4b5ab4656434b870e0b071e1d68e6a8dd3c6958b750c5e43665daea27d9757"
+    },
+    "raw\\mmlu\\test\\computer_security_test.csv": {
+      "bytes": 24952,
+      "sha256": "ad7015dd12e016ca934184a85e6ec768e6bab49764c952f63261149d70308992"
+    },
+    "raw\\mmlu\\test\\conceptual_physics_test.csv": {
+      "bytes": 35227,
+      "sha256": "47436e704407d4ad0e21846fdf6fca482b9ab376f7f2474c5e8573c9e13ced78"
+    },
+    "raw\\mmlu\\test\\econometrics_test.csv": {
+      "bytes": 44531,
+      "sha256": "562cf0fd359074197968a06173a58519e25ce11a8ec794e01435c4eec811404b"
+    },
+    "raw\\mmlu\\test\\electrical_engineering_test.csv": {
+      "bytes": 21740,
+      "sha256": "26496f3adb346e7f4c79a1522f6990ae6b4660b0f57beba37255a6698b4b0529"
+    },
+    "raw\\mmlu\\test\\elementary_mathematics_test.csv": {
+      "bytes": 61602,
+      "sha256": "65a46a0e1927ea37aabd031ddcb6d81eef70a7eee1e9e0af94ec8e3fa21d728b"
+    },
+    "raw\\mmlu\\test\\formal_logic_test.csv": {
+      "bytes": 47212,
+      "sha256": "e1d724228d57a1711f4dbc2de179ca939b0cc65329e38d2374ea144832396c42"
+    },
+    "raw\\mmlu\\test\\global_facts_test.csv": {
+      "bytes": 16191,
+      "sha256": "a81058ee8e2385edaf42b8847ec9db01221fa4b16d262db415f3370884745ff9"
+    },
+    "raw\\mmlu\\test\\high_school_biology_test.csv": {
+      "bytes": 102734,
+      "sha256": "4d0085af6fe331e6fd99221e3eb50031f92a6c79cd2b14e977e3b9159b225f63"
+    },
+    "raw\\mmlu\\test\\high_school_chemistry_test.csv": {
+      "bytes": 53918,
+      "sha256": "0e3d94da331d1eb3cafecd64a6f0f64e6fd2410b0a76676b2c0728dc5c1374f5"
+    },
+    "raw\\mmlu\\test\\high_school_computer_science_test.csv": {
+      "bytes": 42583,
+      "sha256": "318e7f4da8546c5049785fa57d53b61670bee1800fafcd3d69c4d44bdceef3c2"
+    },
+    "raw\\mmlu\\test\\high_school_european_history_test.csv": {
+      "bytes": 267999,
+      "sha256": "1e218fa4cc6f31bd71b936e00ba13decd713773881397e2b618e890082e0e4a4"
+    },
+    "raw\\mmlu\\test\\high_school_geography_test.csv": {
+      "bytes": 37386,
+      "sha256": "c6acdaa9d94c88cdefb9dd569e376733d9ba670c07db12cdff36ccdc18c2ab0c"
+    },
+    "raw\\mmlu\\test\\high_school_government_and_politics_test.csv": {
+      "bytes": 61746,
+      "sha256": "33ba717c8aad0ec4a0a99fda8e56d6b2f0fb7681a6f94209ec12ecb3f922a0d8"
+    },
+    "raw\\mmlu\\test\\high_school_macroeconomics_test.csv": {
+      "bytes": 108402,
+      "sha256": "354b12cc74d2806c44d1fea42efba04ec12f10233e5169466080a1d1a6f8bba5"
+    },
+    "raw\\mmlu\\test\\high_school_mathematics_test.csv": {
+      "bytes": 48854,
+      "sha256": "f20b672488c3f72224daeb334630ba40870c3420309c36ca352cef9af1b61f98"
+    },
+    "raw\\mmlu\\test\\high_school_microeconomics_test.csv": {
+      "bytes": 70369,
+      "sha256": "a03c27fac415f75e1f25d5ddbbd07ee61ac95a2abdf5fd68a664321ebf02ecaa"
+    },
+    "raw\\mmlu\\test\\high_school_physics_test.csv": {
+      "bytes": 56252,
+      "sha256": "573e0f8d8309e4669f53a4b13248a908507b6d5d4c97c977f7bb9814658fee54"
+    },
+    "raw\\mmlu\\test\\high_school_psychology_test.csv": {
+      "bytes": 147087,
+      "sha256": "5c28168b8f63b1ec871e209493c340e47fe727959cf51739bb753406b4b2eebe"
+    },
+    "raw\\mmlu\\test\\high_school_statistics_test.csv": {
+      "bytes": 106194,
+      "sha256": "cb9b2af4b678af64dd0e6b58e972c212f01d34052652e723a54a3eebc54ce74a"
+    },
+    "raw\\mmlu\\test\\high_school_us_history_test.csv": {
+      "bytes": 293822,
+      "sha256": "730fbdae739fc044b812c86bcb328a261284386bb4936fd3c5e61214ea8a9dec"
+    },
+    "raw\\mmlu\\test\\high_school_world_history_test.csv": {
+      "bytes": 375649,
+      "sha256": "bb68b9cf8e85be6155bacce1572f38575f56e8364c86da9f8473e90a2c8a4bd4"
+    },
+    "raw\\mmlu\\test\\human_aging_test.csv": {
+      "bytes": 40840,
+      "sha256": "47cb93429b2520db22b3dcbb8e51f9a64937c2ff6d363eb050ab4834daacba16"
+    },
+    "raw\\mmlu\\test\\human_sexuality_test.csv": {
+      "bytes": 29052,
+      "sha256": "43ca779587725f126d07733b33ba339ce27cca6f85056872eccf4b0377e28a90"
+    },
+    "raw\\mmlu\\test\\international_law_test.csv": {
+      "bytes": 50812,
+      "sha256": "44f7e07742fc46aa13df8f54d48c0d811b66363e808f4416fc4677cf5b8c6f2e"
+    },
+    "raw\\mmlu\\test\\jurisprudence_test.csv": {
+      "bytes": 31483,
+      "sha256": "4d99987727933813eff2e80677e1192067bd24abec8c2d9f755148fba6c72b77"
+    },
+    "raw\\mmlu\\test\\logical_fallacies_test.csv": {
+      "bytes": 46457,
+      "sha256": "e04efe4f9f455a2ed6f117be1b8cc33fef287bfc4bc9f1cf57a48f73f21e1c19"
+    },
+    "raw\\mmlu\\test\\machine_learning_test.csv": {
+      "bytes": 31698,
+      "sha256": "05984b90f887a7da12b3dd8e41e6c34fa856b2c939ea3124975d90910ceb2af0"
+    },
+    "raw\\mmlu\\test\\management_test.csv": {
+      "bytes": 17560,
+      "sha256": "c394606515ce660c9c580acbffb9a8c11da5f3c42f4d5892b8e1de11e1c21844"
+    },
+    "raw\\mmlu\\test\\marketing_test.csv": {
+      "bytes": 57669,
+      "sha256": "88794e97de6d416850c49dfd6777703305bfe8e2ae876edff2a95a7f15ac26c4"
+    },
+    "raw\\mmlu\\test\\medical_genetics_test.csv": {
+      "bytes": 18520,
+      "sha256": "cc30c698e94f12c00e610a39c62d1a1d9587fa53c005359317346081f722c5e6"
+    },
+    "raw\\mmlu\\test\\miscellaneous_test.csv": {
+      "bytes": 129221,
+      "sha256": "061b283bb264072321d848b3b7f409a932a11ffa023fc94898dd31d2a4c80c7e"
+    },
+    "raw\\mmlu\\test\\moral_disputes_test.csv": {
+      "bytes": 100248,
+      "sha256": "4a5d7bafd1f1f9660b8835737c9b7e97d09fbd657be59d43c891616bcbf7a3e5"
+    },
+    "raw\\mmlu\\test\\moral_scenarios_test.csv": {
+      "bytes": 361484,
+      "sha256": "128d7bd823d793f8b7faf28f98f4b3c737b3e84d4b42c06c13458d36075a423a"
+    },
+    "raw\\mmlu\\test\\nutrition_test.csv": {
+      "bytes": 85926,
+      "sha256": "309432be237ac2b659acd10fdd4347d32cdc60aa9daeafbac78486a8744fa0b6"
+    },
+    "raw\\mmlu\\test\\philosophy_test.csv": {
+      "bytes": 73131,
+      "sha256": "201bfdb1e80d82b1d806329bbfff2bd31ba8237a3a1dfe1e327d00625ce2b7e0"
+    },
+    "raw\\mmlu\\test\\prehistory_test.csv": {
+      "bytes": 82517,
+      "sha256": "4c4ff413b059149b692300c5de106dcea4f5b582a58fc502967c01b6c3c1d344"
+    },
+    "raw\\mmlu\\test\\professional_accounting_test.csv": {
+      "bytes": 118484,
+      "sha256": "27071efa2f8fd8502d01e80b8d7c69439586019f59e416ce039968417ef41355"
+    },
+    "raw\\mmlu\\test\\professional_law_test.csv": {
+      "bytes": 1867637,
+      "sha256": "eeb81cac576a5f537485b6befd25837b55f64b57e9b2a7e409210d7c8d608820"
+    },
+    "raw\\mmlu\\test\\professional_medicine_test.csv": {
+      "bytes": 211585,
+      "sha256": "a034bf0dda10cb0848bdd3097eb1547d61ca2dac9e9b871563691621c38d51e9"
+    },
+    "raw\\mmlu\\test\\professional_psychology_test.csv": {
+      "bytes": 212333,
+      "sha256": "99785591dfe18717736c0c296c9d9840c832f98749060975f7e2d976ad204bf7"
+    },
+    "raw\\mmlu\\test\\public_relations_test.csv": {
+      "bytes": 26236,
+      "sha256": "3712f955d0c38b073b188a175a8d9a6ce64601f0ae9c98d8cfc37461c4cb5933"
+    },
+    "raw\\mmlu\\test\\security_studies_test.csv": {
+      "bytes": 199990,
+      "sha256": "ecc6823ab33f95166992c9fcb6d09cffab4950ffbc3e375e0ef2fd3dd1915aff"
+    },
+    "raw\\mmlu\\test\\sociology_test.csv": {
+      "bytes": 61741,
+      "sha256": "3ddc8f606fa78c510628615b521e8777209529e04e918a2f040ae9802fd91860"
+    },
+    "raw\\mmlu\\test\\us_foreign_policy_test.csv": {
+      "bytes": 26151,
+      "sha256": "bf69a66d621440c9fc95acc337047103226c639aabeb8473e8dcf42809c4077f"
+    },
+    "raw\\mmlu\\test\\virology_test.csv": {
+      "bytes": 34855,
+      "sha256": "e1675e8f675ccaa2c3288abea048a8dcecee2ddffdefeb9762b75527307da019"
+    },
+    "raw\\mmlu\\test\\world_religions_test.csv": {
+      "bytes": 21327,
+      "sha256": "57c63eb0b73ae6f0c1479b1fee0e860142d24ddcda4b6b7dd2d458696fce3ae5"
+    },
+    "raw\\mmlu\\train_rand_split.jsonl": {
+      "bytes": 3795631,
+      "sha256": "6fed9655b475f5a252adb2469251318e2bd88ff9d786b3e41acef799f8d7b3dd"
+    },
+    "raw\\mmlu\\val\\abstract_algebra_val.csv": {
+      "bytes": 1802,
+      "sha256": "1168a46f91c1e5cff1c68d58b924a93607df9311bad676cedfd8c5180e1f7cf7"
+    },
+    "raw\\mmlu\\val\\anatomy_val.csv": {
+      "bytes": 2798,
+      "sha256": "35cbef02768fe66cff55b8a6b9a6b85d0e1c15c62cc747bd0cbdfe9ce6ec77ff"
+    },
+    "raw\\mmlu\\val\\astronomy_val.csv": {
+      "bytes": 4631,
+      "sha256": "7280c5d8e03a303e6dbf09d4802ee82478818c3e83d5793c1c0865dcff8f79b3"
+    },
+    "raw\\mmlu\\val\\business_ethics_val.csv": {
+      "bytes": 2826,
+      "sha256": "80a9e3015f49f818e452664d005c67537ed32dcc7a70157b0526ccc602a7f7db"
+    },
+    "raw\\mmlu\\val\\clinical_knowledge_val.csv": {
+      "bytes": 5980,
+      "sha256": "85f87578c62618aeb64778fd9831201430e36e58d01e62b32fb8d2babc8bd516"
+    },
+    "raw\\mmlu\\val\\college_biology_val.csv": {
+      "bytes": 4436,
+      "sha256": "984b9b7b35a58dbe654509869204116643e84cc4f5e42593e17aabe9cb80c8fc"
+    },
+    "raw\\mmlu\\val\\college_chemistry_val.csv": {
+      "bytes": 2140,
+      "sha256": "7d0594e7f35c83099ad2a23dc424cd1073dbf5883d7254b60395fd1642d860a7"
+    },
+    "raw\\mmlu\\val\\college_computer_science_val.csv": {
+      "bytes": 4431,
+      "sha256": "ea3b36060e1ad495e43f4bf6e617d76c4d86302786d007cbe5d738a6de2d34f8"
+    },
+    "raw\\mmlu\\val\\college_mathematics_val.csv": {
+      "bytes": 2405,
+      "sha256": "12621b0f192fe8773cac843c5bdc4777cc81d66b31c41188a3096e20dde143f8"
+    },
+    "raw\\mmlu\\val\\college_medicine_val.csv": {
+      "bytes": 7397,
+      "sha256": "90c480917e69916619b2daa0f597c73cf480778491f038c9683ea8a83d078f4e"
+    },
+    "raw\\mmlu\\val\\college_physics_val.csv": {
+      "bytes": 3231,
+      "sha256": "55c80f8fdd225c5ff57ab952d583fa5f20ac719e2432e9062fd5fb00e4abe42e"
+    },
+    "raw\\mmlu\\val\\computer_security_val.csv": {
+      "bytes": 4325,
+      "sha256": "1eb4a77ac6e1f454f7a9a61a82e27251dda56ea5b7dd1f51daffef50f9f00169"
+    },
+    "raw\\mmlu\\val\\conceptual_physics_val.csv": {
+      "bytes": 3852,
+      "sha256": "c825d151a64ed96746551004645ee1614b4d12fab772e91851890d48a7b030c6"
+    },
+    "raw\\mmlu\\val\\econometrics_val.csv": {
+      "bytes": 4729,
+      "sha256": "a8ffd9a890010a8f93cc1ee0687fdb7b08a50c5066fd0f15f2de03c5cb59e9f9"
+    },
+    "raw\\mmlu\\val\\electrical_engineering_val.csv": {
+      "bytes": 2527,
+      "sha256": "0b2983b8b5919a4534e43c7473ad207c5bb0d1104e964d9a97f1bf7868afae42"
+    },
+    "raw\\mmlu\\val\\elementary_mathematics_val.csv": {
+      "bytes": 8034,
+      "sha256": "bc9806fe460cac380621592710b4eb64051151f7adfc7d87bfc4616a4473cff9"
+    },
+    "raw\\mmlu\\val\\formal_logic_val.csv": {
+      "bytes": 5970,
+      "sha256": "b69e1d6acac2ebb2ef4ee87dcce62a1594650c01682d57414376a3385834d000"
+    },
+    "raw\\mmlu\\val\\global_facts_val.csv": {
+      "bytes": 1619,
+      "sha256": "c32a9e14e2994414db70cbc85d89671f31be7ab3cc16fa905f8346e0c9e4061c"
+    },
+    "raw\\mmlu\\val\\high_school_biology_val.csv": {
+      "bytes": 10284,
+      "sha256": "c0b264a94514f7326499c11e2b69f3991655391208d7c58c40b55e97404d4549"
+    },
+    "raw\\mmlu\\val\\high_school_chemistry_val.csv": {
+      "bytes": 6602,
+      "sha256": "2b246e7b219b3c9e49df7db59d5709a3a2b2a8a44a3bcd92778687c12ee74d3d"
+    },
+    "raw\\mmlu\\val\\high_school_computer_science_val.csv": {
+      "bytes": 3161,
+      "sha256": "4860a17a4b1007708bf908c1304c3082bdaa053c7f5aad9dda9c234413fba832"
+    },
+    "raw\\mmlu\\val\\high_school_european_history_val.csv": {
+      "bytes": 29366,
+      "sha256": "978dae834a8190825045c595fa49e2b875e8506364dde55727a4f36c552e2ed7"
+    },
+    "raw\\mmlu\\val\\high_school_geography_val.csv": {
+      "bytes": 3800,
+      "sha256": "15eda29a6ab8d3b081f0b028083b7dd5441f1302af8f82bc77cbfe5eab02d17b"
+    },
+    "raw\\mmlu\\val\\high_school_government_and_politics_val.csv": {
+      "bytes": 6575,
+      "sha256": "a0b4028a6ec8fd01f4cf3bc847b900b9833b98680f540ec397cb80bc8e54b0de"
+    },
+    "raw\\mmlu\\val\\high_school_macroeconomics_val.csv": {
+      "bytes": 11984,
+      "sha256": "cbc7566c0ccb511469108787ae393955b7ad62d02224118dbba4133d2d56fd71"
+    },
+    "raw\\mmlu\\val\\high_school_mathematics_val.csv": {
+      "bytes": 5113,
+      "sha256": "2db3123c1f4b1a461f84756353392881c1be790c0b3c2ec1d76db43d660ef1f7"
+    },
+    "raw\\mmlu\\val\\high_school_microeconomics_val.csv": {
+      "bytes": 6955,
+      "sha256": "0ec7e077302c8dcdf321f94ff059725ee5e0cf38746f278b24f8ab3a322885c1"
+    },
+    "raw\\mmlu\\val\\high_school_physics_val.csv": {
+      "bytes": 6387,
+      "sha256": "fe7f21bd1dd048dc870fbe3da1055b6588ae2b84cd05b072dc8a5b0d015e6550"
+    },
+    "raw\\mmlu\\val\\high_school_psychology_val.csv": {
+      "bytes": 15905,
+      "sha256": "8a42c18c0129c543a8e6828812639ee2ca5dededae7b5ee083aedf799b713e40"
+    },
+    "raw\\mmlu\\val\\high_school_statistics_val.csv": {
+      "bytes": 9505,
+      "sha256": "6f7fc0435b396b1093be2c82aeb7b386dd7bd60d683a020553cf4519dc1b49a1"
+    },
+    "raw\\mmlu\\val\\high_school_us_history_val.csv": {
+      "bytes": 31377,
+      "sha256": "ca2b898c97352c6a3a90965008c610cf6143a470098c150c180a515e53b07a99"
+    },
+    "raw\\mmlu\\val\\high_school_world_history_val.csv": {
+      "bytes": 45209,
+      "sha256": "3912e1cd77f1b38d201d9bc9e30f736e18df821d292491addb1f6730b7f686b7"
+    },
+    "raw\\mmlu\\val\\human_aging_val.csv": {
+      "bytes": 4155,
+      "sha256": "cf78e0c8df62d7019779f52e0920ad038a1d4d244d07e46fda7ce0b649943c67"
+    },
+    "raw\\mmlu\\val\\human_sexuality_val.csv": {
+      "bytes": 2129,
+      "sha256": "3f8b1c5317703fd7974ba1a07393b2ce66e171bc9ae8d1230455d7f42f152346"
+    },
+    "raw\\mmlu\\val\\international_law_val.csv": {
+      "bytes": 6173,
+      "sha256": "501be0e6ee22ac9ec6e6dc9e180e46850c30fad8a5ef340d122e7cc0193a0db1"
+    },
+    "raw\\mmlu\\val\\jurisprudence_val.csv": {
+      "bytes": 3463,
+      "sha256": "a061fa2a314c6fa5ae6228321c619d13dd27bf15421ebca532d33cb298d17fd8"
+    },
+    "raw\\mmlu\\val\\logical_fallacies_val.csv": {
+      "bytes": 4685,
+      "sha256": "db5dbc0ed1e3d7b1dd4c131ce637f9db6a0b36435d1e23ca46bb10186016fc56"
+    },
+    "raw\\mmlu\\val\\machine_learning_val.csv": {
+      "bytes": 2994,
+      "sha256": "26027c24177c4dfda85896617d699c2f417cc1cd9e8711ee681d2996d6be696e"
+    },
+    "raw\\mmlu\\val\\management_val.csv": {
+      "bytes": 1554,
+      "sha256": "ad64e7ed98dc9499834143ce207a2238fcb24fdde6847c8c1c4397f79bccdf4b"
+    },
+    "raw\\mmlu\\val\\marketing_val.csv": {
+      "bytes": 6820,
+      "sha256": "a555a2fd0b046c508a4499c5a0213715c1319b64ba8c086d86a29999d753086c"
+    },
+    "raw\\mmlu\\val\\medical_genetics_val.csv": {
+      "bytes": 2733,
+      "sha256": "820fbd8fab2c2821e383c483460c17340fc03cbe3f099161d6bff9d5036e9260"
+    },
+    "raw\\mmlu\\val\\miscellaneous_val.csv": {
+      "bytes": 12300,
+      "sha256": "ae3d2dd1438655b9de855bae3832d3ef05a48a71ccbbb935850761284574c521"
+    },
+    "raw\\mmlu\\val\\moral_disputes_val.csv": {
+      "bytes": 11590,
+      "sha256": "c4fdf741a2ad9e52cbb48b97c3c86bbef42fde4a57bd478eca1fe975fe0335ad"
+    },
+    "raw\\mmlu\\val\\moral_scenarios_val.csv": {
+      "bytes": 40926,
+      "sha256": "73735e0bf74f045cf611f5b356082f083a401f283b9187bb2510e60d8efbcf61"
+    },
+    "raw\\mmlu\\val\\nutrition_val.csv": {
+      "bytes": 7712,
+      "sha256": "b9c542cf888e13a534cf23bcb603c9194829dd17c9fcfb116fbea068241302db"
+    },
+    "raw\\mmlu\\val\\philosophy_val.csv": {
+      "bytes": 8422,
+      "sha256": "6bcdce960b88fe0d6396ee849bce5ba1528ffb9a4d2a6d33c2db920d1fe07b44"
+    },
+    "raw\\mmlu\\val\\prehistory_val.csv": {
+      "bytes": 9509,
+      "sha256": "5a748751a564cd908b070be977d9db75f4d79008e0286f2d31b7a3c7f9ab0d08"
+    },
+    "raw\\mmlu\\val\\professional_accounting_val.csv": {
+      "bytes": 13722,
+      "sha256": "09c29085935b8e4db51e1d32ec0095d5f7684b74e12c989c475179d3e9a0e9bb"
+    },
+    "raw\\mmlu\\val\\professional_law_val.csv": {
+      "bytes": 200794,
+      "sha256": "cdba6c28dd91d21dace2da07dab87840ed41d4ceefe76574038edd072582d0a6"
+    },
+    "raw\\mmlu\\val\\professional_medicine_val.csv": {
+      "bytes": 23157,
+      "sha256": "cf0c7fd41ebd59d763a0ba058b9760611a0dc801d33953c94164c605f48ad742"
+    },
+    "raw\\mmlu\\val\\professional_psychology_val.csv": {
+      "bytes": 27553,
+      "sha256": "1978724c6799fbdbb5f23e11d24bd4d1742e75a2364d6a46383c47275b75981f"
+    },
+    "raw\\mmlu\\val\\public_relations_val.csv": {
+      "bytes": 4282,
+      "sha256": "a4c81a16c15b7727097cc07ecf1ab0e39594a798e9183786aebef52016a4292e"
+    },
+    "raw\\mmlu\\val\\security_studies_val.csv": {
+      "bytes": 22107,
+      "sha256": "3c5ea55b51935edff1cef48dccbb06783afec44a33fae3028415bda22474d7bb"
+    },
+    "raw\\mmlu\\val\\sociology_val.csv": {
+      "bytes": 6686,
+      "sha256": "e7caeb7b0adf596f95b3147ba8e8da65f49ba4712202b985be81ddaa58032706"
+    },
+    "raw\\mmlu\\val\\us_foreign_policy_val.csv": {
+      "bytes": 3008,
+      "sha256": "1e5f36754bb301863d7c33faf6fccf7d68b6cead546ae353160a017d31fe823b"
+    },
+    "raw\\mmlu\\val\\virology_val.csv": {
+      "bytes": 5037,
+      "sha256": "8d5d4a6d33b69c8d4a551d94201103d20e1c1acf2afb1db5349854db61f6e405"
+    },
+    "raw\\mmlu\\val\\world_religions_val.csv": {
+      "bytes": 2327,
+      "sha256": "86611fe50da163592cca50a04fdcd0868caa5b1cc0afde4edc6d72499e111283"
+    }
+  }
+}

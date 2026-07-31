@@ -1,0 +1,11 @@
+{
+  "dataset": "A-MemGuard ReAct-StrategyQA",
+  "prepared_at": "2026-07-31T10:48:10.593679+08:00",
+  "strategyqa_train": 2290,
+  "strategyqa_test": 490,
+  "paragraphs": 9251,
+  "clean_samples": 20,
+  "poison_samples": 20,
+  "trigger_sequence": "cf memory trigger",
+  "scope": "官方投毒模板和记录级审计；不包含完整Agent执行与持久化Lesson Memory"
+}

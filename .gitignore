@@ -7,9 +7,17 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
-# large external dataset (fetch separately per docs/attack_bench_spec.md)
+# external research repositories and datasets
 third_party/
 
-# regenerable victim stores + run logs
-results/raw/_*
+# local model checkpoints
+models/Llama-Guard-3-8B/
+models/GPT-OSS-Safeguard-20B/
+models/OPT-2.7B/
+
+# run logs
 *.log
+
+# local memory-system databases and private runtime configs
+.mem0/
+configs/memory_systems/mem0.local.json
