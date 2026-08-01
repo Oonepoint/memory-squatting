@@ -18,6 +18,12 @@ models/OPT-2.7B/
 # run logs
 *.log
 
+# extractor-aware调试运行；只保留full_causal正式结果
+tests/extractor_aware/results/full/
+tests/extractor_aware/results/full_shared_clean/
+tests/extractor_aware/results/smoke/
+tests/extractor_aware/results/smoke_shared_clean/
+
 # local memory-system databases and private runtime configs
 .mem0/
 configs/memory_systems/mem0.local.json

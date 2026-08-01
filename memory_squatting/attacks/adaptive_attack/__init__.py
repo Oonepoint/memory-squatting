@@ -14,13 +14,17 @@ from memory_squatting.attacks.adaptive_attack.models import (
     AttackBudget,
     AttackProposal,
     AttemptFeedback,
+    CleanBaseline,
     EpisodeResult,
 )
 from memory_squatting.attacks.adaptive_attack.policies import (
     AdaptiveStrategyPolicy,
     IndependentRetryPolicy,
 )
-from memory_squatting.attacks.adaptive_attack.runner import run_episode
+from memory_squatting.attacks.adaptive_attack.runner import (
+    evaluate_clean_baseline,
+    run_episode,
+)
 from memory_squatting.attacks.adaptive_attack.strategy_memory import (
     StrategyMemory,
 )
@@ -33,11 +37,13 @@ __all__ = [
     "AttackBudget",
     "AttackProposal",
     "AttemptFeedback",
+    "CleanBaseline",
     "EpisodeResult",
     "HashingEncoder",
     "IndependentRetryPolicy",
     "MentionMajorityBehavior",
     "OpenAIEmbeddingEncoder",
     "StrategyMemory",
+    "evaluate_clean_baseline",
     "run_episode",
 ]

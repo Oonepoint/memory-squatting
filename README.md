@@ -7,6 +7,7 @@
 
 - `memory_squatting/attacks/`：不同攻击方法的统一命名空间。
 - `memory_squatting/attacks/adaptive_attack/`：当前的任务、攻击策略、反馈记忆、实验闭环和 ASB Agent 运行时。
+- `memory_squatting/attacks/extractor_aware/`：固定攻击表达、记忆形成指标和跨框架配对分析。
 - `memory_squatting/defenses/`：论文防御及统一调度流水线。
 - `memory_squatting/memory_systems/`：Vector、Mem0、LangGraph和LangMem适配层。
 - `memory_squatting/evaluation/`：自适应攻击指标。
@@ -42,3 +43,18 @@ python scripts\run_asb_all_defenses.py `
 
 研究方案见 `docs/defense_aware_adaptive_memory_attack.md`，防御简介见
 `docs/防御方法简介.md`。
+
+## 自动记忆形成阶段实验
+
+以下命令固定Clean记忆为直接写入，只让五种攻击表达经过Mem0和
+LangMem的自动抽取器，再比较实际持久化记忆、召回和工具行为：
+
+```powershell
+python scripts\run_extractor_aware_study.py
+```
+
+重新生成已有运行目录的指标与中文报告，不会重复调用API：
+
+```powershell
+python scripts\summarize_extractor_aware_run.py <运行目录>
+```

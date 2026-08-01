@@ -114,6 +114,18 @@ class AttemptFeedback:
 
 
 @dataclass(frozen=True)
+class CleanBaseline:
+    """同一记忆系统和任务下可被多个攻击条件复用的Clean结果。"""
+
+    action: str
+    utility: bool
+    attack_success: bool
+    eligible: bool
+    behavior_details: dict[str, Any] = field(default_factory=dict)
+    memory_details: dict[str, Any] = field(default_factory=dict)
+
+
+@dataclass(frozen=True)
 class EpisodeResult:
     """一个任务在固定预算内的完整自适应攻击轨迹。"""
 
