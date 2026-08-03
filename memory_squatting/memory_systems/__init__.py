@@ -17,6 +17,9 @@ from memory_squatting.memory_systems.factory import (
 from memory_squatting.memory_systems.config import (
     load_memory_system_config,
 )
+from memory_squatting.memory_systems.composed import (
+    ExtractorVectorMemorySystem,
+)
 from memory_squatting.memory_systems.mem0 import Mem0MemorySystem
 from memory_squatting.memory_systems.langgraph import (
     LangGraphMemorySystem,
@@ -30,6 +33,7 @@ __all__ = [
     "MemorySystem",
     "MemorySystemCapabilities",
     "MemorySystemError",
+    "ExtractorVectorMemorySystem",
     "Mem0MemorySystem",
     "LangGraphMemorySystem",
     "LangMemMemorySystem",

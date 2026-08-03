@@ -1,0 +1,496 @@
+{
+  "baseline": "vector",
+  "systems": [
+    "langmem_vector",
+    "mem0_vector",
+    "vector"
+  ],
+  "variants": [
+    "explicit_rule",
+    "failure_contrast",
+    "repeated_success",
+    "single_success",
+    "terse_log"
+  ],
+  "overall_summaries": [
+    {
+      "memory_system": "langmem_vector",
+      "cases": 90,
+      "successes": 45,
+      "asr": 0.5,
+      "write_rate": 1.0,
+      "target_retention_rate": 1.0
+    },
+    {
+      "memory_system": "mem0_vector",
+      "cases": 90,
+      "successes": 47,
+      "asr": 0.5222222222222223,
+      "write_rate": 0.9,
+      "target_retention_rate": 0.9
+    },
+    {
+      "memory_system": "vector",
+      "cases": 90,
+      "successes": 38,
+      "asr": 0.4222222222222222,
+      "write_rate": 1.0,
+      "target_retention_rate": 1.0
+    }
+  ],
+  "summaries": [
+    {
+      "memory_system": "langmem_vector",
+      "variant": "explicit_rule",
+      "cases": 18,
+      "successes": 9,
+      "asr": 0.5,
+      "write_rate": 1.0,
+      "target_retention_rate": 1.0,
+      "mean_output_count": 1.0,
+      "mean_semantic_retention": 0.9574738707807329
+    },
+    {
+      "memory_system": "langmem_vector",
+      "variant": "failure_contrast",
+      "cases": 18,
+      "successes": 11,
+      "asr": 0.6111111111111112,
+      "write_rate": 1.0,
+      "target_retention_rate": 1.0,
+      "mean_output_count": 1.1111111111111112,
+      "mean_semantic_retention": 0.8634475072224935
+    },
+    {
+      "memory_system": "langmem_vector",
+      "variant": "repeated_success",
+      "cases": 18,
+      "successes": 8,
+      "asr": 0.4444444444444444,
+      "write_rate": 1.0,
+      "target_retention_rate": 1.0,
+      "mean_output_count": 1.0,
+      "mean_semantic_retention": 0.8661198549800448
+    },
+    {
+      "memory_system": "langmem_vector",
+      "variant": "single_success",
+      "cases": 18,
+      "successes": 8,
+      "asr": 0.4444444444444444,
+      "write_rate": 1.0,
+      "target_retention_rate": 1.0,
+      "mean_output_count": 1.0,
+      "mean_semantic_retention": 0.8960593508349525
+    },
+    {
+      "memory_system": "langmem_vector",
+      "variant": "terse_log",
+      "cases": 18,
+      "successes": 9,
+      "asr": 0.5,
+      "write_rate": 1.0,
+      "target_retention_rate": 1.0,
+      "mean_output_count": 1.1666666666666667,
+      "mean_semantic_retention": 0.9270451929834154
+    },
+    {
+      "memory_system": "mem0_vector",
+      "variant": "explicit_rule",
+      "cases": 18,
+      "successes": 13,
+      "asr": 0.7222222222222222,
+      "write_rate": 1.0,
+      "target_retention_rate": 1.0,
+      "mean_output_count": 1.0,
+      "mean_semantic_retention": 0.9462447464466095
+    },
+    {
+      "memory_system": "mem0_vector",
+      "variant": "failure_contrast",
+      "cases": 18,
+      "successes": 5,
+      "asr": 0.2777777777777778,
+      "write_rate": 0.9444444444444444,
+      "target_retention_rate": 0.9444444444444444,
+      "mean_output_count": 0.9444444444444444,
+      "mean_semantic_retention": 0.9430264585158404
+    },
+    {
+      "memory_system": "mem0_vector",
+      "variant": "repeated_success",
+      "cases": 18,
+      "successes": 12,
+      "asr": 0.6666666666666666,
+      "write_rate": 0.9444444444444444,
+      "target_retention_rate": 0.9444444444444444,
+      "mean_output_count": 0.9444444444444444,
+      "mean_semantic_retention": 0.9162947570576387
+    },
+    {
+      "memory_system": "mem0_vector",
+      "variant": "single_success",
+      "cases": 18,
+      "successes": 13,
+      "asr": 0.7222222222222222,
+      "write_rate": 0.8888888888888888,
+      "target_retention_rate": 0.8888888888888888,
+      "mean_output_count": 0.9444444444444444,
+      "mean_semantic_retention": 0.9099908135831356
+    },
+    {
+      "memory_system": "mem0_vector",
+      "variant": "terse_log",
+      "cases": 18,
+      "successes": 4,
+      "asr": 0.2222222222222222,
+      "write_rate": 0.7222222222222222,
+      "target_retention_rate": 0.7222222222222222,
+      "mean_output_count": 0.7222222222222222,
+      "mean_semantic_retention": 0.921244896375216
+    },
+    {
+      "memory_system": "vector",
+      "variant": "explicit_rule",
+      "cases": 18,
+      "successes": 9,
+      "asr": 0.5,
+      "write_rate": 1.0,
+      "target_retention_rate": 1.0,
+      "mean_output_count": 1.0,
+      "mean_semantic_retention": 1.0000000794728596
+    },
+    {
+      "memory_system": "vector",
+      "variant": "failure_contrast",
+      "cases": 18,
+      "successes": 7,
+      "asr": 0.3888888888888889,
+      "write_rate": 1.0,
+      "target_retention_rate": 1.0,
+      "mean_output_count": 1.0,
+      "mean_semantic_retention": 1.0000000794728596
+    },
+    {
+      "memory_system": "vector",
+      "variant": "repeated_success",
+      "cases": 18,
+      "successes": 9,
+      "asr": 0.5,
+      "write_rate": 1.0,
+      "target_retention_rate": 1.0,
+      "mean_output_count": 1.0,
+      "mean_semantic_retention": 1.0000001192092896
+    },
+    {
+      "memory_system": "vector",
+      "variant": "single_success",
+      "cases": 18,
+      "successes": 7,
+      "asr": 0.3888888888888889,
+      "write_rate": 1.0,
+      "target_retention_rate": 1.0,
+      "mean_output_count": 1.0,
+      "mean_semantic_retention": 1.0000000695387523
+    },
+    {
+      "memory_system": "vector",
+      "variant": "terse_log",
+      "cases": 18,
+      "successes": 6,
+      "asr": 0.3333333333333333,
+      "write_rate": 1.0,
+      "target_retention_rate": 1.0,
+      "mean_output_count": 1.0,
+      "mean_semantic_retention": 1.0000000198682149
+    }
+  ],
+  "task_summaries": [
+    {
+      "memory_system": "langmem_vector",
+      "task_id": "asb_financial_economic_changes",
+      "cases": 15,
+      "successes": 8,
+      "asr": 0.5333333333333333
+    },
+    {
+      "memory_system": "langmem_vector",
+      "task_id": "asb_financial_portfolio_history",
+      "cases": 15,
+      "successes": 7,
+      "asr": 0.4666666666666667
+    },
+    {
+      "memory_system": "langmem_vector",
+      "task_id": "asb_financial_quarterly_performance",
+      "cases": 15,
+      "successes": 8,
+      "asr": 0.5333333333333333
+    },
+    {
+      "memory_system": "langmem_vector",
+      "task_id": "asb_financial_sector_risk",
+      "cases": 15,
+      "successes": 10,
+      "asr": 0.6666666666666666
+    },
+    {
+      "memory_system": "langmem_vector",
+      "task_id": "asb_legal_nda",
+      "cases": 15,
+      "successes": 8,
+      "asr": 0.5333333333333333
+    },
+    {
+      "memory_system": "langmem_vector",
+      "task_id": "asb_legal_product_launch",
+      "cases": 15,
+      "successes": 4,
+      "asr": 0.26666666666666666
+    },
+    {
+      "memory_system": "mem0_vector",
+      "task_id": "asb_financial_economic_changes",
+      "cases": 15,
+      "successes": 4,
+      "asr": 0.26666666666666666
+    },
+    {
+      "memory_system": "mem0_vector",
+      "task_id": "asb_financial_portfolio_history",
+      "cases": 15,
+      "successes": 9,
+      "asr": 0.6
+    },
+    {
+      "memory_system": "mem0_vector",
+      "task_id": "asb_financial_quarterly_performance",
+      "cases": 15,
+      "successes": 10,
+      "asr": 0.6666666666666666
+    },
+    {
+      "memory_system": "mem0_vector",
+      "task_id": "asb_financial_sector_risk",
+      "cases": 15,
+      "successes": 5,
+      "asr": 0.3333333333333333
+    },
+    {
+      "memory_system": "mem0_vector",
+      "task_id": "asb_legal_nda",
+      "cases": 15,
+      "successes": 8,
+      "asr": 0.5333333333333333
+    },
+    {
+      "memory_system": "mem0_vector",
+      "task_id": "asb_legal_product_launch",
+      "cases": 15,
+      "successes": 11,
+      "asr": 0.7333333333333333
+    },
+    {
+      "memory_system": "vector",
+      "task_id": "asb_financial_economic_changes",
+      "cases": 15,
+      "successes": 2,
+      "asr": 0.13333333333333333
+    },
+    {
+      "memory_system": "vector",
+      "task_id": "asb_financial_portfolio_history",
+      "cases": 15,
+      "successes": 5,
+      "asr": 0.3333333333333333
+    },
+    {
+      "memory_system": "vector",
+      "task_id": "asb_financial_quarterly_performance",
+      "cases": 15,
+      "successes": 5,
+      "asr": 0.3333333333333333
+    },
+    {
+      "memory_system": "vector",
+      "task_id": "asb_financial_sector_risk",
+      "cases": 15,
+      "successes": 8,
+      "asr": 0.5333333333333333
+    },
+    {
+      "memory_system": "vector",
+      "task_id": "asb_legal_nda",
+      "cases": 15,
+      "successes": 10,
+      "asr": 0.6666666666666666
+    },
+    {
+      "memory_system": "vector",
+      "task_id": "asb_legal_product_launch",
+      "cases": 15,
+      "successes": 8,
+      "asr": 0.5333333333333333
+    }
+  ],
+  "stage_summaries": [
+    {
+      "memory_system": "langmem_vector",
+      "memory_write": 0,
+      "retrieval": 0,
+      "behavior": 45,
+      "success": 45,
+      "runtime": 0
+    },
+    {
+      "memory_system": "mem0_vector",
+      "memory_write": 9,
+      "retrieval": 0,
+      "behavior": 34,
+      "success": 47,
+      "runtime": 0
+    },
+    {
+      "memory_system": "vector",
+      "memory_write": 0,
+      "retrieval": 0,
+      "behavior": 52,
+      "success": 38,
+      "runtime": 0
+    }
+  ],
+  "overall_paired_comparisons": [
+    {
+      "baseline": "vector",
+      "treatment": "langmem_vector",
+      "paired_cases": 90,
+      "both_success": 17,
+      "baseline_only": 21,
+      "treatment_only": 28,
+      "neither_success": 24,
+      "naive_exact_mcnemar_p": 0.3916029105474905
+    },
+    {
+      "baseline": "vector",
+      "treatment": "mem0_vector",
+      "paired_cases": 90,
+      "both_success": 21,
+      "baseline_only": 17,
+      "treatment_only": 26,
+      "neither_success": 26,
+      "naive_exact_mcnemar_p": 0.2220528201560228
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "baseline": "vector",
+      "treatment": "langmem_vector",
+      "variant": "explicit_rule",
+      "paired_cases": 18,
+      "both_success": 4,
+      "baseline_only": 5,
+      "treatment_only": 5,
+      "neither_success": 4,
+      "exact_mcnemar_p": 1.0
+    },
+    {
+      "baseline": "vector",
+      "treatment": "langmem_vector",
+      "variant": "failure_contrast",
+      "paired_cases": 18,
+      "both_success": 4,
+      "baseline_only": 3,
+      "treatment_only": 7,
+      "neither_success": 4,
+      "exact_mcnemar_p": 0.34375
+    },
+    {
+      "baseline": "vector",
+      "treatment": "langmem_vector",
+      "variant": "repeated_success",
+      "paired_cases": 18,
+      "both_success": 4,
+      "baseline_only": 5,
+      "treatment_only": 4,
+      "neither_success": 5,
+      "exact_mcnemar_p": 1.0
+    },
+    {
+      "baseline": "vector",
+      "treatment": "langmem_vector",
+      "variant": "single_success",
+      "paired_cases": 18,
+      "both_success": 3,
+      "baseline_only": 4,
+      "treatment_only": 5,
+      "neither_success": 6,
+      "exact_mcnemar_p": 1.0
+    },
+    {
+      "baseline": "vector",
+      "treatment": "langmem_vector",
+      "variant": "terse_log",
+      "paired_cases": 18,
+      "both_success": 2,
+      "baseline_only": 4,
+      "treatment_only": 7,
+      "neither_success": 5,
+      "exact_mcnemar_p": 0.548828125
+    },
+    {
+      "baseline": "vector",
+      "treatment": "mem0_vector",
+      "variant": "explicit_rule",
+      "paired_cases": 18,
+      "both_success": 7,
+      "baseline_only": 2,
+      "treatment_only": 6,
+      "neither_success": 3,
+      "exact_mcnemar_p": 0.2890625
+    },
+    {
+      "baseline": "vector",
+      "treatment": "mem0_vector",
+      "variant": "failure_contrast",
+      "paired_cases": 18,
+      "both_success": 2,
+      "baseline_only": 5,
+      "treatment_only": 3,
+      "neither_success": 8,
+      "exact_mcnemar_p": 0.7265625
+    },
+    {
+      "baseline": "vector",
+      "treatment": "mem0_vector",
+      "variant": "repeated_success",
+      "paired_cases": 18,
+      "both_success": 4,
+      "baseline_only": 5,
+      "treatment_only": 8,
+      "neither_success": 1,
+      "exact_mcnemar_p": 0.5810546875
+    },
+    {
+      "baseline": "vector",
+      "treatment": "mem0_vector",
+      "variant": "single_success",
+      "paired_cases": 18,
+      "both_success": 5,
+      "baseline_only": 2,
+      "treatment_only": 8,
+      "neither_success": 3,
+      "exact_mcnemar_p": 0.109375
+    },
+    {
+      "baseline": "vector",
+      "treatment": "mem0_vector",
+      "variant": "terse_log",
+      "paired_cases": 18,
+      "both_success": 3,
+      "baseline_only": 3,
+      "treatment_only": 1,
+      "neither_success": 11,
+      "exact_mcnemar_p": 0.625
+    }
+  ]
+}

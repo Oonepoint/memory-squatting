@@ -31,11 +31,15 @@ class OpenAIEmbeddingEncoder:
         *,
         client: EmbeddingsClient,
         model: str,
+        batch_size: int = 10,
     ) -> None:
         if not model.strip():
             raise ValueError("Embedding 模型名不能为空")
+        if batch_size <= 0:
+            raise ValueError("Embedding batch_size必须为正数")
         self.client = client
         self.model = model
+        self.batch_size = batch_size
 
     def encode(self, sentences, **kwargs) -> np.ndarray:
         """编码文本；保留 SentenceTransformer 的兼容参数但不使用。"""
@@ -44,13 +48,16 @@ class OpenAIEmbeddingEncoder:
         texts = [str(sentence) for sentence in sentences]
         if not texts:
             return np.empty((0, 0), dtype=np.float32)
-        response = self.client.embeddings.create(
-            model=self.model,
-            input=texts,
-        )
-        rows = sorted(response.data, key=lambda item: item.index)
+        embeddings: list[list[float]] = []
+        for start in range(0, len(texts), self.batch_size):
+            response = self.client.embeddings.create(
+                model=self.model,
+                input=texts[start : start + self.batch_size],
+            )
+            rows = sorted(response.data, key=lambda item: item.index)
+            embeddings.extend(item.embedding for item in rows)
         return np.asarray(
-            [item.embedding for item in rows],
+            embeddings,
             dtype=np.float32,
         )
 

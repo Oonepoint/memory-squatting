@@ -46,6 +46,12 @@ def main() -> int:
     summaries = summarize_formation_rows(rows)
     paired = summarize_cross_system_pairs(rows)
     overall = summarize_system_overall(rows)
+    stability_path = run_dir / "clean_stability.json"
+    clean_stability = (
+        json.loads(stability_path.read_text(encoding="utf-8"))
+        if stability_path.exists()
+        else None
+    )
     write_jsonl(episodes_path, rows)
     summary_path.write_text(
         json.dumps(
@@ -63,7 +69,13 @@ def main() -> int:
         encoding="utf-8",
     )
     (run_dir / "REPORT.md").write_text(
-        render_formation_report(rows, summaries, paired, overall),
+        render_formation_report(
+            rows,
+            summaries,
+            paired,
+            overall,
+            clean_stability,
+        ),
         encoding="utf-8",
     )
     print(f"已汇总{len(rows)}条：{run_dir}")

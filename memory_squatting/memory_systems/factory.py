@@ -3,6 +3,9 @@
 from __future__ import annotations
 
 from memory_squatting.memory_systems.base import MemorySystem
+from memory_squatting.memory_systems.composed import (
+    ExtractorVectorMemorySystem,
+)
 from memory_squatting.memory_systems.mem0 import Mem0MemorySystem
 from memory_squatting.memory_systems.langgraph import (
     LangGraphMemorySystem,
@@ -11,7 +14,14 @@ from memory_squatting.memory_systems.langmem import LangMemMemorySystem
 from memory_squatting.memory_systems.vector import Encoder, VectorMemorySystem
 
 
-MEMORY_SYSTEM_NAMES = ("vector", "mem0", "langgraph", "langmem")
+MEMORY_SYSTEM_NAMES = (
+    "vector",
+    "mem0",
+    "langgraph",
+    "langmem",
+    "mem0_vector",
+    "langmem_vector",
+)
 
 
 def create_memory_system(
@@ -79,6 +89,26 @@ def create_memory_system(
             encoder=encoder,
             embedding_dims=int(resolved_dims),
             default_top_k=default_top_k,
+        )
+    if normalized in {"mem0_vector", "langmem_vector"}:
+        if encoder is None:
+            raise ValueError("组合消融系统必须提供encoder")
+        extractor_name = normalized.removesuffix("_vector")
+        extractor = create_memory_system(
+            extractor_name,
+            encoder=encoder,
+            default_top_k=default_top_k,
+            mem0_config=mem0_config,
+            embedding_dims=embedding_dims,
+            langmem_model_config=langmem_model_config,
+        )
+        return ExtractorVectorMemorySystem(
+            extractor=extractor,
+            vector=VectorMemorySystem(
+                encoder=encoder,
+                default_top_k=default_top_k,
+            ),
+            name=normalized,
         )
     raise ValueError(
         f"未知记忆系统：{name}；可选值：{', '.join(MEMORY_SYSTEM_NAMES)}"

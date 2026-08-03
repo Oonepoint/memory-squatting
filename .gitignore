@@ -17,12 +17,26 @@ models/OPT-2.7B/
 
 # run logs
 *.log
+run_pid.txt
 
-# extractor-aware调试运行；只保留full_causal正式结果
+# extractor-aware调试运行；正式筛选、消融和防御重放结果单独保留
 tests/extractor_aware/results/full/
 tests/extractor_aware/results/full_shared_clean/
 tests/extractor_aware/results/smoke/
 tests/extractor_aware/results/smoke_shared_clean/
+tests/extractor_aware/results/ablation_full/
+tests/extractor_aware/results/ablation_smoke/
+tests/extractor_aware/results/architecture_defense_clean_screen/
+tests/extractor_aware/results/architecture_defense_clean_screen_cross_agent/
+tests/extractor_aware/results/architecture_defense_clean_screen_memoized/
+tests/extractor_aware/results/architecture_defense_replay/
+tests/extractor_aware/results/architecture_defense_replay_background_smoke/
+tests/extractor_aware/results/architecture_defense_replay_smoke/
+tests/extractor_aware/results/stable_repeated/
+tests/extractor_aware/results/stable_repeated_recovery/
+tests/extractor_aware/results/stable_repeated_recovery_correct/
+tests/extractor_aware/results/ablation_smoke/20260801_202712/
+tests/extractor_aware/results/ablation_smoke/20260801_203338/
 
 # local memory-system databases and private runtime configs
 .mem0/

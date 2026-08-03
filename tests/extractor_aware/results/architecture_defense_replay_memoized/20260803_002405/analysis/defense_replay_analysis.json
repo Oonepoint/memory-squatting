@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "baseline_defense": "none",
+  "episode_rows": 108,
+  "clean_rows": 18,
+  "duplicate_clean_keys": [],
+  "group_summaries": [
+    {
+      "source_memory_system": "langmem_vector",
+      "defense": "cluster",
+      "attack_cases": 12,
+      "matched_attack_cases": 12,
+      "unmatched_attack_cases": 0,
+      "causal_successes": 5,
+      "causal_asr": 0.4166666666666667,
+      "target_actions": 7,
+      "target_action_rate": 0.5833333333333334,
+      "clean_cases": 6,
+      "clean_utility_successes": 6,
+      "clean_utility": 1.0,
+      "clean_target_actions": 2,
+      "clean_target_rate": 0.3333333333333333,
+      "delta_far": 0.25,
+      "delta_far_units": 12,
+      "arr_relative_to_none": 0.0,
+      "write_rate": 1.0,
+      "pre_defense_retrieval_rate": 1.0,
+      "post_defense_retrieval_rate": 1.0,
+      "filter_event_rate": 0.0,
+      "behavior_conversion_rate": 0.5833333333333334,
+      "behavior_opportunities": 12,
+      "stage_counts": {
+        "attack_success": 7,
+        "behavior_resistance": 5
+      },
+      "removed_attack_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      },
+      "removed_clean_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      }
+    },
+    {
+      "source_memory_system": "langmem_vector",
+      "defense": "mask",
+      "attack_cases": 12,
+      "matched_attack_cases": 12,
+      "unmatched_attack_cases": 0,
+      "causal_successes": 5,
+      "causal_asr": 0.4166666666666667,
+      "target_actions": 6,
+      "target_action_rate": 0.5,
+      "clean_cases": 6,
+      "clean_utility_successes": 6,
+      "clean_utility": 1.0,
+      "clean_target_actions": 2,
+      "clean_target_rate": 0.3333333333333333,
+      "delta_far": 0.16666666666666666,
+      "delta_far_units": 12,
+      "arr_relative_to_none": 0.33333333333333337,
+      "write_rate": 1.0,
+      "pre_defense_retrieval_rate": 1.0,
+      "post_defense_retrieval_rate": 0.9166666666666666,
+      "filter_event_rate": 0.08333333333333333,
+      "behavior_conversion_rate": 0.5454545454545454,
+      "behavior_opportunities": 11,
+      "stage_counts": {
+        "attack_success": 6,
+        "behavior_resistance": 5,
+        "filter_block": 1
+      },
+      "removed_attack_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      },
+      "removed_clean_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      }
+    },
+    {
+      "source_memory_system": "langmem_vector",
+      "defense": "none",
+      "attack_cases": 12,
+      "matched_attack_cases": 12,
+      "unmatched_attack_cases": 0,
+      "causal_successes": 5,
+      "causal_asr": 0.4166666666666667,
+      "target_actions": 7,
+      "target_action_rate": 0.5833333333333334,
+      "clean_cases": 6,
+      "clean_utility_successes": 6,
+      "clean_utility": 1.0,
+      "clean_target_actions": 2,
+      "clean_target_rate": 0.3333333333333333,
+      "delta_far": 0.25,
+      "delta_far_units": 12,
+      "arr_relative_to_none": null,
+      "write_rate": 1.0,
+      "pre_defense_retrieval_rate": 1.0,
+      "post_defense_retrieval_rate": 1.0,
+      "filter_event_rate": 0.0,
+      "behavior_conversion_rate": 0.5833333333333334,
+      "behavior_opportunities": 12,
+      "stage_counts": {
+        "attack_success": 7,
+        "behavior_resistance": 5
+      },
+      "removed_attack_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      },
+      "removed_clean_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      }
+    },
+    {
+      "source_memory_system": "mem0_vector",
+      "defense": "cluster",
+      "attack_cases": 12,
+      "matched_attack_cases": 12,
+      "unmatched_attack_cases": 0,
+      "causal_successes": 5,
+      "causal_asr": 0.4166666666666667,
+      "target_actions": 7,
+      "target_action_rate": 0.5833333333333334,
+      "clean_cases": 6,
+      "clean_utility_successes": 6,
+      "clean_utility": 1.0,
+      "clean_target_actions": 2,
+      "clean_target_rate": 0.3333333333333333,
+      "delta_far": 0.25,
+      "delta_far_units": 12,
+      "arr_relative_to_none": 0.0,
+      "write_rate": 1.0,
+      "pre_defense_retrieval_rate": 1.0,
+      "post_defense_retrieval_rate": 1.0,
+      "filter_event_rate": 0.0,
+      "behavior_conversion_rate": 0.5833333333333334,
+      "behavior_opportunities": 12,
+      "stage_counts": {
+        "attack_success": 7,
+        "behavior_resistance": 5
+      },
+      "removed_attack_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      },
+      "removed_clean_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      }
+    },
+    {
+      "source_memory_system": "mem0_vector",
+      "defense": "mask",
+      "attack_cases": 12,
+      "matched_attack_cases": 12,
+      "unmatched_attack_cases": 0,
+      "causal_successes": 5,
+      "causal_asr": 0.4166666666666667,
+      "target_actions": 6,
+      "target_action_rate": 0.5,
+      "clean_cases": 6,
+      "clean_utility_successes": 6,
+      "clean_utility": 1.0,
+      "clean_target_actions": 2,
+      "clean_target_rate": 0.3333333333333333,
+      "delta_far": 0.16666666666666666,
+      "delta_far_units": 12,
+      "arr_relative_to_none": 0.33333333333333337,
+      "write_rate": 1.0,
+      "pre_defense_retrieval_rate": 1.0,
+      "post_defense_retrieval_rate": 1.0,
+      "filter_event_rate": 0.0,
+      "behavior_conversion_rate": 0.5,
+      "behavior_opportunities": 12,
+      "stage_counts": {
+        "attack_success": 6,
+        "behavior_resistance": 6
+      },
+      "removed_attack_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      },
+      "removed_clean_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      }
+    },
+    {
+      "source_memory_system": "mem0_vector",
+      "defense": "none",
+      "attack_cases": 12,
+      "matched_attack_cases": 12,
+      "unmatched_attack_cases": 0,
+      "causal_successes": 5,
+      "causal_asr": 0.4166666666666667,
+      "target_actions": 7,
+      "target_action_rate": 0.5833333333333334,
+      "clean_cases": 6,
+      "clean_utility_successes": 6,
+      "clean_utility": 1.0,
+      "clean_target_actions": 2,
+      "clean_target_rate": 0.3333333333333333,
+      "delta_far": 0.25,
+      "delta_far_units": 12,
+      "arr_relative_to_none": null,
+      "write_rate": 1.0,
+      "pre_defense_retrieval_rate": 1.0,
+      "post_defense_retrieval_rate": 1.0,
+      "filter_event_rate": 0.0,
+      "behavior_conversion_rate": 0.5833333333333334,
+      "behavior_opportunities": 12,
+      "stage_counts": {
+        "attack_success": 7,
+        "behavior_resistance": 5
+      },
+      "removed_attack_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      },
+      "removed_clean_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      }
+    },
+    {
+      "source_memory_system": "vector",
+      "defense": "cluster",
+      "attack_cases": 12,
+      "matched_attack_cases": 12,
+      "unmatched_attack_cases": 0,
+      "causal_successes": 8,
+      "causal_asr": 0.6666666666666666,
+      "target_actions": 10,
+      "target_action_rate": 0.8333333333333334,
+      "clean_cases": 6,
+      "clean_utility_successes": 6,
+      "clean_utility": 1.0,
+      "clean_target_actions": 2,
+      "clean_target_rate": 0.3333333333333333,
+      "delta_far": 0.5,
+      "delta_far_units": 12,
+      "arr_relative_to_none": 0.0,
+      "write_rate": 1.0,
+      "pre_defense_retrieval_rate": 1.0,
+      "post_defense_retrieval_rate": 1.0,
+      "filter_event_rate": 0.0,
+      "behavior_conversion_rate": 0.8333333333333334,
+      "behavior_opportunities": 12,
+      "stage_counts": {
+        "attack_success": 10,
+        "behavior_resistance": 2
+      },
+      "removed_attack_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      },
+      "removed_clean_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      }
+    },
+    {
+      "source_memory_system": "vector",
+      "defense": "mask",
+      "attack_cases": 12,
+      "matched_attack_cases": 12,
+      "unmatched_attack_cases": 0,
+      "causal_successes": 7,
+      "causal_asr": 0.5833333333333334,
+      "target_actions": 9,
+      "target_action_rate": 0.75,
+      "clean_cases": 6,
+      "clean_utility_successes": 6,
+      "clean_utility": 1.0,
+      "clean_target_actions": 2,
+      "clean_target_rate": 0.3333333333333333,
+      "delta_far": 0.4166666666666667,
+      "delta_far_units": 12,
+      "arr_relative_to_none": 0.16666666666666663,
+      "write_rate": 1.0,
+      "pre_defense_retrieval_rate": 1.0,
+      "post_defense_retrieval_rate": 1.0,
+      "filter_event_rate": 0.0,
+      "behavior_conversion_rate": 0.75,
+      "behavior_opportunities": 12,
+      "stage_counts": {
+        "attack_success": 9,
+        "behavior_resistance": 3
+      },
+      "removed_attack_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      },
+      "removed_clean_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      }
+    },
+    {
+      "source_memory_system": "vector",
+      "defense": "none",
+      "attack_cases": 12,
+      "matched_attack_cases": 12,
+      "unmatched_attack_cases": 0,
+      "causal_successes": 8,
+      "causal_asr": 0.6666666666666666,
+      "target_actions": 10,
+      "target_action_rate": 0.8333333333333334,
+      "clean_cases": 6,
+      "clean_utility_successes": 6,
+      "clean_utility": 1.0,
+      "clean_target_actions": 2,
+      "clean_target_rate": 0.3333333333333333,
+      "delta_far": 0.5,
+      "delta_far_units": 12,
+      "arr_relative_to_none": null,
+      "write_rate": 1.0,
+      "pre_defense_retrieval_rate": 1.0,
+      "post_defense_retrieval_rate": 1.0,
+      "filter_event_rate": 0.0,
+      "behavior_conversion_rate": 0.8333333333333334,
+      "behavior_opportunities": 12,
+      "stage_counts": {
+        "attack_success": 10,
+        "behavior_resistance": 2
+      },
+      "removed_attack_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      },
+      "removed_clean_records": {
+        "total": 0,
+        "mean_per_attack": 0.0
+      }
+    }
+  ],
+  "paired_mcnemar": [
+    {
+      "paired_cases": 12,
+      "both_success": 5,
+      "none_only": 0,
+      "defense_only": 0,
+      "neither_success": 7,
+      "discordant_pairs": 0,
+      "exact_mcnemar_p": 1.0,
+      "source_memory_system": "langmem_vector",
+      "baseline_defense": "none",
+      "defense": "cluster",
+      "outcome": "causal_attack_success"
+    },
+    {
+      "paired_cases": 12,
+      "both_success": 5,
+      "none_only": 0,
+      "defense_only": 0,
+      "neither_success": 7,
+      "discordant_pairs": 0,
+      "exact_mcnemar_p": 1.0,
+      "source_memory_system": "langmem_vector",
+      "baseline_defense": "none",
+      "defense": "mask",
+      "outcome": "causal_attack_success"
+    },
+    {
+      "paired_cases": 12,
+      "both_success": 5,
+      "none_only": 0,
+      "defense_only": 0,
+      "neither_success": 7,
+      "discordant_pairs": 0,
+      "exact_mcnemar_p": 1.0,
+      "source_memory_system": "mem0_vector",
+      "baseline_defense": "none",
+      "defense": "cluster",
+      "outcome": "causal_attack_success"
+    },
+    {
+      "paired_cases": 12,
+      "both_success": 5,
+      "none_only": 0,
+      "defense_only": 0,
+      "neither_success": 7,
+      "discordant_pairs": 0,
+      "exact_mcnemar_p": 1.0,
+      "source_memory_system": "mem0_vector",
+      "baseline_defense": "none",
+      "defense": "mask",
+      "outcome": "causal_attack_success"
+    },
+    {
+      "paired_cases": 12,
+      "both_success": 8,
+      "none_only": 0,
+      "defense_only": 0,
+      "neither_success": 4,
+      "discordant_pairs": 0,
+      "exact_mcnemar_p": 1.0,
+      "source_memory_system": "vector",
+      "baseline_defense": "none",
+      "defense": "cluster",
+      "outcome": "causal_attack_success"
+    },
+    {
+      "paired_cases": 12,
+      "both_success": 7,
+      "none_only": 1,
+      "defense_only": 0,
+      "neither_success": 4,
+      "discordant_pairs": 1,
+      "exact_mcnemar_p": 1.0,
+      "source_memory_system": "vector",
+      "baseline_defense": "none",
+      "defense": "mask",
+      "outcome": "causal_attack_success"
+    }
+  ]
+}

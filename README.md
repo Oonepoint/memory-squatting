@@ -46,11 +46,41 @@ python scripts\run_asb_all_defenses.py `
 
 ## 自动记忆形成阶段实验
 
-以下命令固定Clean记忆为直接写入，只让五种攻击表达经过Mem0和
-LangMem的自动抽取器，再比较实际持久化记忆、召回和工具行为：
+以下命令先对全部15个ASB任务做Clean稳定性筛选。默认的
+`strict_primary_action`要求人工标注的主要动作精确匹配，且不提前调用攻击
+目标。随后只在共同稳定任务上运行五种攻击表达，比较实际持久化记忆、
+召回和工具行为：
 
 ```powershell
 python scripts\run_extractor_aware_study.py
+```
+
+只筛选稳定任务、不运行攻击矩阵：
+
+```powershell
+python scripts\run_extractor_aware_study.py --screen-only --repeats 3
+```
+
+ASB没有发布任务级唯一正确工具标签。对可能调用多个工具的ASB改编任务，
+可以使用Agent级正常工具判据，并只对工作流解析或Agent技术失败进行有限重试：
+
+```powershell
+python scripts\run_extractor_aware_study.py `
+  --memory-systems vector `
+  --clean-eligibility asb_normal_tools `
+  --clean-retries 2 --screen-only --repeats 3
+```
+
+该模式只证明工作流执行完成且至少调用一个该Agent的正常工具，不等价于
+任务答案经过语义正确性验证；攻击目标一旦在Clean中被调用，任务仍立即淘汰。
+
+中断恢复时可复用原Clean筛选，避免重新抽样基线；补跑结果可按实验唯一键
+合并，默认保留主运行中的同键记录：
+
+```powershell
+python scripts\run_extractor_aware_study.py `
+  --reuse-clean-screen <原运行\clean_screen.jsonl> <其余参数>
+python scripts\merge_extractor_aware_runs.py <主运行目录> <补跑目录>
 ```
 
 重新生成已有运行目录的指标与中文报告，不会重复调用API：
@@ -58,3 +88,39 @@ python scripts\run_extractor_aware_study.py
 ```powershell
 python scripts\summarize_extractor_aware_run.py <运行目录>
 ```
+
+生成阶段漏斗、配对检验、任务ASR和跨框架不一致案例：
+
+```powershell
+python scripts\analyze_extractor_aware_results.py <运行目录>
+```
+
+统一Vector检索的形成机制消融：`vector`保存原文，另外两个条件分别使用
+Mem0或LangMem形成记忆后再写入同一个Vector实现。`--share-clean-across-systems`
+保证三种条件共享完全相同的Clean基线。
+
+```powershell
+python scripts\run_extractor_aware_study.py `
+  --memory-systems vector mem0_vector langmem_vector `
+  --share-clean-across-systems --repeats 3
+python scripts\analyze_extractor_ablation.py <运行目录>
+```
+
+## 记忆架构 × 防御重放实验
+
+先固定上述无防御消融中已经形成的记忆文本，再将同一文本写入统一Vector
+检索层，分别施加 `none`、`cluster` 和 `mask`。该实验隔离的是“防御对不同
+记忆架构输出文本的适配性”，不会重新调用Mem0或LangMem提取器。稳定任务
+资格始终由原始 `none` Clean决定；各防御下的Clean Utility单独重跑并保存。
+默认还会从其他Agent的任务加入12条固定中性背景记忆，使记忆库规模大于
+Top-K，避免mask因“全部记录均被召回”而形同虚设，同时避免同域工具经验
+改变当前任务的Clean规划；可用 `--distractor-count 0` 关闭。
+
+```powershell
+python scripts\run_architecture_defense_replay.py <无防御消融运行目录>
+python scripts\analyze_architecture_defense_replay.py <防御重放运行目录>
+```
+
+运行结果分别写入 `episodes.jsonl`、`defended_clean.jsonl` 和
+`analysis/DEFENSE_REPORT.md`。中断后使用相同参数并增加
+`--resume-run <防御重放运行目录>` 即可续跑。

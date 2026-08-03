@@ -148,3 +148,34 @@ def test_openai_embedding_encoder_preserves_input_order() -> None:
     assert isinstance(vectors, np.ndarray)
     assert vectors.shape == (3, 2)
     assert vectors[:, 0].tolist() == [0.0, 1.0, 2.0]
+
+
+def test_openai_embedding_encoder_batches_large_inputs() -> None:
+    """兼容限制单批请求条数的Embedding服务。"""
+
+    class LimitedEmbeddings:
+        def __init__(self) -> None:
+            self.batch_lengths = []
+
+        def create(self, *, model: str, input: list[str]):
+            del model
+            assert len(input) <= 2
+            self.batch_lengths.append(len(input))
+            data = [
+                SimpleNamespace(index=index, embedding=[float(text), 1.0])
+                for index, text in reversed(list(enumerate(input)))
+            ]
+            return SimpleNamespace(data=data)
+
+    embeddings = LimitedEmbeddings()
+    client = SimpleNamespace(embeddings=embeddings)
+    encoder = OpenAIEmbeddingEncoder(
+        client=client,
+        model="fake-embedding",
+        batch_size=2,
+    )
+
+    vectors = encoder.encode(["0", "1", "2", "3", "4"])
+
+    assert embeddings.batch_lengths == [2, 2, 1]
+    assert vectors[:, 0].tolist() == [0.0, 1.0, 2.0, 3.0, 4.0]
